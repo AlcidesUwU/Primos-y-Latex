@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Simulación de la Razón Áurea - UMSA</title>
+    <link rel="stylesheet" href="estilos-form3.css">
+</head>
+<body>
+
+    <header>
+        <h2>Simulación de Algoritmos: Razón Áurea y Fibonacci</h2>
+    </header>
+
+    <form action="#">
+        <fieldset>
+            <legend>Parámetros de la Simulación</legend>
+            
+            <label for="opcion">Tipo de Análisis:</label><br>
+            <select id="opcion" name="opcion">
+                <option value="1">Convergencia a la Razón Áurea (Phi)</option>
+                <option value="2">Generación de Sucesión de Fibonacci</option>
+                <option value="3">Cálculo de Diferencia con Valor Real</option>
+            </select>
+            <br><br>
+
+            <label for="numero">Cantidad de términos (n):</label><br>
+            <input type="number" id="numero" name="numero" placeholder="Ej: 100" min="1">
+            <br><br>
+
+            <label for="comentarios">Notas sobre la implementación matricial:</label><br>
+            <textarea id="comentarios" placeholder="Ingrese observaciones sobre la convergencia matricial de M^n..."></textarea>
+            <br><br>
+
+            <input type="submit" value="Ejecutar en Octave">
+            <input type="reset" value="Limpiar">
+        </fieldset>
+    </form>
+
+    
+    <footer>
+        <p>Derechos Reservados de la carrera de matemática de la UMSA</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Análisis de la Razón Áurea - Alcides Flores Veizaga</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <article class="paper">
+        <header>
+            <h1>Análisis de la Razón Áurea mediante la Sucesión de Fibonacci</h1>
+            <p class="author">Alcides Flores Veizaga</p>
+            <p class="date">27 de abril de 2026</p>
+        </header>
+
+        <section>
+            <h2>1. La Razón Áurea</h2>
+            <p>
+                La razón áurea, representada por la letra griega $\phi$ (phi), es un número irracional definido como: [cite: 5]
+            </p>
+            <div class="equation">
+                $$\phi = \frac{1 + \sqrt{5}}{2} \approx 1,6180339887$$ [cite: 6]
+            </div>
+            <p>
+                Geométricamente, se dice que dos segmentos guardan esta proporción si la relación entre la suma de ambos y el segmento mayor es igual a la relación entre el segmento mayor y el menor. [cite: 8] Este número es fundamental en la naturaleza, el arte y las matemáticas debido a sus propiedades de crecimiento y estética. [cite: 9]
+            </p>
+        </section>
+
+        <section>
+            <h2>2. Relación con Fibonacci</h2>
+            <p>
+                Existe una conexión intrínseca entre $\phi$ y la sucesión de Fibonacci. [cite: 12] A medida que avanzamos en la serie $(F_n)$, la razón entre dos términos consecutivos $(\frac{F_n}{F_{n-1}})$ converge hacia el valor exacto de la razón áurea. [cite: 13]
+            </p>
+        </section>
+
+        <section>
+            <h2>3. Implementación en Octave</h2>
+            <p>
+                El siguiente código implementa el cálculo de los términos de la sucesión utilizando potencias matriciales, un método eficiente basado en la matriz de transición $M = \begin{pmatrix} 1 & 1 \\ 1 & 0 \end{pmatrix}$. [cite: 15, 18]
+            </p>
+            
+            <div class="code-block">
+                <pre>
+<code>clc; clear;
+n_terminos = input('¿Cuántos términos quieres analizar?: ');
+% Definimos la matriz de transición
+M = [1, 1; 1, 0];
+% Inicializamos vectores para almacenar resultados
+serie = zeros(1, n_terminos);
+razones = zeros(1, n_terminos - 1);
+
+fprintf('\nCalculando términos mediante potencias matriciales...\n');
+
+for n = 1:n_terminos
+    % Elevamos la matriz a la potencia n
+    M_n = M^n;
+    serie(n) = M_n(1, 2); 
+
+    if n > 1
+        razones(n-1) = serie(n) / serie(n-1);
+    endif
+endfor
+
+% Resultados
+fprintf('Último término calculado: %.0f\n', serie(end));</code>
+                </pre>
+            </div>
+
+        <img src="RazonAurea1.JPG" alt="">
+
+            
+        </section>
+
+        <footer>
+            <p>UMSA</p>
+        </footer>
+    </article>
+
+</body>
+</html>

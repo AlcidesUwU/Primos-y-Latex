@@ -1,0 +1,112 @@
+/* Configuración General */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+header {
+    background-color: #1a3a6c; /* Azul UMSA */
+    color: white;
+    padding: 15px;
+    text-align: center;
+    border-radius: 8px 8px 0 0;
+}
+
+h2 {
+    margin: 0;
+    font-size: 1.5em;
+}
+
+/* Estilo del Formulario */
+form {
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 0 0 8px 8px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+fieldset {
+    border: 1.5px solid #1a3a6c;
+    border-radius: 5px;
+    padding: 20px;
+}
+
+legend {
+    font-weight: bold;
+    color: #1a3a6c;
+    padding: 0 10px;
+}
+
+label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+
+input[type="number"], 
+select, 
+textarea {
+    width: 95%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-family: inherit;
+}
+
+textarea {
+    height: 80px;
+    resize: vertical;
+}
+
+/* Botones */
+input[type="submit"] {
+    background-color: #1a3a6c;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+input[type="submit"]:hover {
+    background-color: #265499;
+}
+
+input[type="reset"] {
+    background-color: #e74c3c;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+input[type="reset"]:hover {
+    background-color: #c0392b;
+}
+
+/* Información de Estado */
+.referencia {
+    max-width: 600px;
+    margin: 20px auto;
+    background-color: #e8f0fe;
+    padding: 10px;
+    border-left: 5px solid #1a3a6c;
+    font-size: 0.9em;
+}
+
+/* Pie de Página */
+footer {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 0.85em;
+    color: #666;
+    border-top: 1px solid #ccc;
+    padding-top: 10px;
+}
